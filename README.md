@@ -1,113 +1,18 @@
-<div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · salmaelmabrouki</sub></p>
-<h1>salma el mabrouki</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<h1 align="center">Hi 👋, I'm Salma El Mabrouki</h1>
 
-<p><a href="https://github.com/salmaelmabrouki">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/142407965?u=2576cb012601e80e1a617691d22a4e58cf0ff6b6&amp;v=4" width="180" alt="salma el mabrouki GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+<h3 align="center">Software Engineer | Full Stack Developer</h3>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · JavaScript · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>12 contributions · 4 active days</p></td>
-</tr>
-</table>
+### Connect with me:
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+<a href="https://www.linkedin.com/in/salmaelmabrouki/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+</a>
 
-<h2>Proof at a glance</h2>
+### Languages and Tools:
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>12</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="salma el mabrouki GitHub proof metrics" />
-</picture>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,python,django,fastapi,react,angular,nextjs,js,ts,html,css,mysql,postgres,docker,linux,git,github,figma&perline=12" />
 </p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&repos=salmaelmabrouki%2Fanalyse-feeling&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&repos=salmaelmabrouki%2Fanalyse-feeling&v=recruiter-projects-1&mode=dark" width="100%" alt="salma el mabrouki selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/salmaelmabrouki/analyse-feeling">analyse-feeling</a></h3>
-<p>feelings analyse with python</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/salmaelmabrouki/analyse-feeling">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="salma el mabrouki technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>30% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>25% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>21% of public code</sub></td>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>14% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>8% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=salmaelmabrouki&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="salma el mabrouki contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/salmaelmabrouki">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>salma el mabrouki · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
