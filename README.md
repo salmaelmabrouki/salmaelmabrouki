@@ -44,12 +44,32 @@
   </a>
 </p>
 
-## 📊 GitHub Stats
+---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=salmaelmabrouki&show_icons=true&theme=tokyonight&hide_border=true" alt="Salma's GitHub Stats" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=salmaelmabrouki&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=salmaelmabrouki&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F142407965%3Fu%3D2576cb012601e80e1a617691d22a4e58cf0ff6b6%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Salma El Mabrouki's projects" />
+</picture>
 
-<p align="center">
-  <i>Building, learning and growing one project at a time. 🚀</i>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=salmaelmabrouki&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=salmaelmabrouki&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
+
+<a href="https://github.com/salmaelmabrouki">GitHub</a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=salmaelmabrouki&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=salmaelmabrouki&mode=dark&v=2026-11-11" width="100%" alt="About Salma El Mabrouki" />
+</picture>
+
+### Up close
+
+<a href="https://github.com/salmaelmabrouki/analyse-feeling"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=salmaelmabrouki&i=0&r=analyse-feeling&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=salmaelmabrouki&i=0&r=analyse-feeling&mode=dark&v=2026-11-11" width="49%" alt="analyse-feeling: feelings analysis with Python" /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=salmaelmabrouki&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=salmaelmabrouki&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, streak and year" />
+</picture>
+
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
